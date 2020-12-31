@@ -2,7 +2,7 @@
 
 [https://github.com/my5G/my5G-RANTester/wiki](https://github.com/my5G/my5G-RANTester/wiki)
 
-Contributing
+## Contributing
 
 [https://github.com/my5G/template/blob/main/CONTRIBUTING.md](https://github.com/my5G/template/blob/main/CONTRIBUTING.md)
 
