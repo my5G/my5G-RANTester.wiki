@@ -4,11 +4,9 @@ Make also sure that you are in directory **my5G-RANTester/cmd**, then run the mo
 ```
 
 The result should be similar to the following:
-<p align="">
-     <img src="docs/media/img/my5gRANTesterOk.png"/>
-</p>
+[[https://github.com/my5G/my5G-RANTester/blob/master/docs/media/img/my5gRANTesterOk.png|5G-RANTester-Test]]
 
-# More information
+## More information
    
 If my5G-RANTester was successfully installed, you may find useful take a look in the [USAGE](https://github.com/my5G/my5G-RANTester/blob/develop/USAGE.md) manual that also presents several examples.
 
