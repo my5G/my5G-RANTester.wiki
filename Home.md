@@ -1,11 +1,7 @@
-## Documentation
+Installation:
+* [from source](https://github.com/my5G/my5G-RANTester/wiki/Install-from-source)
+* using containers
 
-[https://github.com/my5G/my5G-RANTester/wiki](https://github.com/my5G/my5G-RANTester/wiki)
+[Checking the basic installation](https://github.com/my5G/my5G-RANTester/wiki/Check-basic-install)
 
-## Contributing
-
-[https://github.com/my5G/template/blob/main/CONTRIBUTING.md](https://github.com/my5G/template/blob/main/CONTRIBUTING.md)
-
-## License
-
-Apache 2.0
+[Troubleshooting](https://github.com/my5G/my5G-RANTester/wiki/Troubleshooting)
