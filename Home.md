@@ -4,4 +4,6 @@ Installation:
 
 [Checking the basic installation](https://github.com/my5G/my5G-RANTester/wiki/Check-basic-install)
 
+[How to use](https://github.com/my5G/my5G-RANTester/wiki/Usage)
+
 [Troubleshooting](https://github.com/my5G/my5G-RANTester/wiki/Troubleshooting)
