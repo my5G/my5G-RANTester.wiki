@@ -56,11 +56,7 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
 For tests with * imsi UEs was automatized and you have to include them in web UI of test core as show below.
 
 Example: if you want to test 10 UEs you have to included imsi UE range to 2089300000001 from 2089300000010 in web UI. You can change other values in config/config.yml for example opc,k as you interest and used them in testing but imsi and hplmn will follow the range above.
-  <p align="">
-     <img src="docs/media/img/ues10.png"/>
-  </p>
+[[https://github.com/my5G/my5G-RANTester/blob/master/docs/media/img/ues10.png|10 UEs]]
   
 Example: if you want to test 2 UEs you have to include imsi 2089300000001 and 2089300000002 in web UI of test core.
- <p align="">
-     <img src="docs/media/img/ue_configuration.png"/>
- </p>
+[[https://github.com/my5G/my5G-RANTester/blob/master/docs/media/img/ue_configuration.png|UE configuration]]
