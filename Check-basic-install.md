@@ -1,10 +1,16 @@
 Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test:
+
 ```
 ./app ue
 ```
 
-The result should be similar to the following:
-[[https://github.com/my5G/my5G-RANTester/blob/master/docs/media/img/my5gRANTesterOk.png|5G-RANTester-Test]]
+Recommendation: Start Wireshark to capture any traffic with ngap || sctp || nas || pfcp || icmp || gtp and visualize procedures for registration of UE.
+
+If registration of UE is successful then you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
+
+```
+ping google.com -I uetun1
+```
 
 ## More information
    
