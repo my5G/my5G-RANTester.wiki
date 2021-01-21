@@ -10,15 +10,29 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
             ```
               ./app load-test -n <number of UEs that you want to test in load tests>
             ```
+
     - For example for testing with 3 UEs:
             ```
               ./app load-test -n 3
             ```
+
+     - If registration of UEs are successful so you can test connectivity of UEs with internet as show below:
+          ```
+            ping google.com -I uetun1
+            ping google.com -I uetun2
+            ping google.com -I uetun3
+          ```
+
 - Test with an UE and a GNB.
     - You can use command to test:
              ``` ./app ue ```
     - Configurations in config/config.yml.
-    
+    - If registration of UE is successful so you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
+    ```
+      ping google.com -I uetun1
+           
+    ```
+
 ## Additional comments
 
 
