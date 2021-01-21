@@ -6,6 +6,7 @@
 
 The installation can be done directly in the host OS or inside a virtual machine (VM).
 
+## Requirements
 
 Install Go (assuming there is no previous version installed):
 ```
