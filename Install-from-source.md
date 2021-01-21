@@ -6,17 +6,6 @@
 
 The installation can be done directly in the host OS or inside a virtual machine (VM).
 
-## Requirements
-
-Install GCC:
-```
-sudo apt update && sudo apt -y install build-essential
-```
-
-Install GSL:
-```
-sudo apt -y install libgsl-dev
-```
 
 Install Go (assuming there is no previous version installed):
 ```
@@ -56,13 +45,6 @@ amfif:
   ip: "127.0.0.1"
   port: 38412
   name: "free5gc"
-```
-
-2. Change **upif** with UPF IP address and port (N3 reference point). For example:
-```yaml
-upfif:
-  ip: "10.200.200.102"
-  port: 2152
 ```
 
 3. Check the values in UE (key,opc,amf), as illustrated below. The same values must be registered in the 5G core under evaluation since they are used by the my5G-RANTester during the tests. For example:
