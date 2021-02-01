@@ -67,7 +67,7 @@ sudo docker-compose up -d
 You can see logs for each service using docker logs command:
 
 ```
-docker logs amf
+docker-compose logs tester
 ```
 
 In line 212 in docker-compose.yaml you can modify command and select another type of test(for example load-test -n 10, see WIKI for more information):
