@@ -51,7 +51,7 @@ ue:
   amf: "8000"
 ```
 
-If you are in the host that containers are running you can use script includes_ues.sh to added imsi and other information that will use by Tester . As show below:
+If you are in the host that containers are running you can use script include_ues.sh to added imsi and other information that will use by Tester . As show below:
 
 ```
 ./include_ues.sh -n <number of UEs that you want to test in load tests>  
