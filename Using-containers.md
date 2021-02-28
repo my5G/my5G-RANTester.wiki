@@ -54,7 +54,7 @@ ue:
 If you are in the host that containers are running you can use script includes_ues.sh to added imsi and other information that will use by Tester . As show below:
 
 ```
-./included_ues.sh -n <number of UEs that you want to test in load tests>  
+./include_ues.sh -n <number of UEs that you want to test in load tests>  
 ```
 
 Remember to restart containers after added imsi and other information by webconsole:
