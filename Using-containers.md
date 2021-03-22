@@ -2,7 +2,7 @@
 
 ### GTP5G kernel module
 
-Due to the UPF issue, it should contain gtp5g kernel module
+Due to the UPF issue, it should contain gtp5g kernel module with kernel version 5.0.0-23-generic.
 
 On you host OS before running containers execute:
 
