@@ -2,7 +2,7 @@
 
 * CPU type: x86-64 (specific model and number of cores only affect performance)
 * RAM: 1 GB
-* Operating System (OS): Linux Ubuntu 18.04 or 20.04 LTS.
+* Operating System (OS): Linux Ubuntu 20.04 LTS.
 
 The installation can be done directly in the host OS or inside a virtual machine (VM).
 
