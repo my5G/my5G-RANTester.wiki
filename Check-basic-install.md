@@ -1,4 +1,4 @@
-Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test:
+Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test (can be necessary the execution with sudo privellege):
 
 ```
 ./app ue
