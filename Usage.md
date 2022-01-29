@@ -5,7 +5,7 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
    ./included_ues.sh <number of UEs that you want to test in load tests>  
 ```
 
-- Load-test with UEs in queue*
+- Load-test with UEs in queue*:
     - You can use the command to test with number of UEs:
             ```
               ./app load-test -n <number of UEs that you want to test in load tests>
@@ -23,7 +23,7 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
             ping google.com -I uetun3
           ```
 
-- Test with an UE and a GNB.
+- Test with an UE and a GNB:
     - You can use command to test:
              ``` ./app ue ```
     - Configurations in config/config.yml.
@@ -32,6 +32,8 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
       ping google.com -I uetun1
            
     ```
+
+ - Functional and Robustness tests:
 
 ## Additional comments
 
