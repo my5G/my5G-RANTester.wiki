@@ -33,7 +33,7 @@ Keep attention about imsi because some tests was automatized(load-tests) and wil
            
     ```
 
- - Functional and Robustness tests:
+
 
 ## Additional comments
 
