@@ -17,6 +17,7 @@ NG-RAN or gNB Configuration:
 
 UE Configuration:
 * **msin**: MSIN number of the UE and it is part of IMSI information. The MCC and MNC must be included in hplmn field.
+
 * **key**: Permanent Subscription Key. The key must be the same set in web ui of 5GC for UE. This field is used for authentication of UE. Currently the my5GTester only supports 5G-AKA authentication method.
 * **opc**: Operator Code Value. The key must be the same set in web ui of 5GC for UE. This field is used for authentication of UE. 
 * **amf**: Authentication Management Field (AMF). This field is used for authentication of UE.
