@@ -9,6 +9,6 @@ Installation:
 
 [Basic usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
-[Conformance and robustness tests](https://github.com/my5G/my5G-RANTester/wiki/Usage)
+[Conformance and robustness tests](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
 
 [Troubleshooting](https://github.com/my5G/my5G-RANTester/wiki/Troubleshooting)
