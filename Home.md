@@ -7,6 +7,8 @@ Installation:
 
 [Configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration)
 
-[How to use](https://github.com/my5G/my5G-RANTester/wiki/Usage)
+[Basic usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
+
+[Conformance and robustness tests](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
 [Troubleshooting](https://github.com/my5G/my5G-RANTester/wiki/Troubleshooting)
