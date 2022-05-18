@@ -19,7 +19,7 @@ $ ./scripts/syncComponents.sh --nrf-branch v1.3.0 --amf-branch v1.3.0 \
  - In this tutorial, we use the following NFs: 
     - AMF, SMF, NRF, VPP-UPF, UDR, UDM, AUSF. All of them with tag 1.3.0.
 
-##### 3- To execute the environment in docker, use the docker-compose and command below:
+##### 3- To execute the OAI-CN in docker, use the docker-compose and command below:
 ```
 oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml up -d
 ```
