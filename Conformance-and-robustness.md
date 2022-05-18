@@ -2,7 +2,7 @@
 
 ### OBS: First to use the tests presents in article use the release version v1.0.0
 
-### OBS: To use conformance and roubstness you can the command line ./app ue
+### OBS: To use conformance and roubstness you can use the command line ./app ue to trigger the UE registration
 
 ### The configuration file used is different from the one in the master, as it contains a greater number of options. Specified below:
 
