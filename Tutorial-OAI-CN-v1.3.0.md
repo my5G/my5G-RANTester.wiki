@@ -1,0 +1,33 @@
+### This documentation is based on the tutorial developed by the OAI team at: 
+* https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/my5grantester_tutorial/docs/DEPLOY_SA5G_WITH_My5g-RANTester.md
+
+### Below is a summary of the steps, described in the tutorial and some observations:
+ 
+##### 1- First builds the images with the tag v1.3.0, more details can be seen [here](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/my5grantester_tutorial/docs/DEPLOY_SA5G_WITH_My5g-RANTester.md):
+```
+# Clone directly on the latest release tag
+$ git clone --branch v1.3.0 https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed.git
+$ cd oai-cn5g-fed
+# and synchronize git sub modules
+$ ./scripts/syncComponents.sh --nrf-branch v1.3.0 --amf-branch v1.3.0 \
+                              --smf-branch v1.3.0 --spgwu-tiny-branch v1.1.5 \
+                              --udr-branch v1.3.0 --udm-branch v1.3.0 \
+                              --ausf-branch v1.3.0 --upf-vpp-branch v1.3.0 \
+                              --nssf-branch v1.3.0
+```
+##### 2- To build the images in docker seen the [Building images](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/my5grantester_tutorial/docs/BUILD_IMAGES.md#3-build-amf-image):
+ - In this tutorial, we use the following NFs: 
+    - AMF, SMF, NRF, VPP-UPF, UDR, UDM, AUSF. All of them with tag 1.3.0.
+
+##### 3- To execute the environment in docker, use the docker-compose and command below:
+```
+oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml up -d
+```
+
+#### 4- Check if all containers are heathly using the command below. For more details check the cited tutorial of OAI in the top of the page:
+```
+docker ps-a
+```
+#### 5- Building the my5G-RANTester image:
+
+#### 6- Execute the my5G-RANTester with robustness and conformance tests:
