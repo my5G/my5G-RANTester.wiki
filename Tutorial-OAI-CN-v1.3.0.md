@@ -24,7 +24,7 @@ $ ./scripts/syncComponents.sh --nrf-branch v1.3.0 --amf-branch v1.3.0 \
 oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml up -d
 ```
 
-#### 4- Check if all containers are heathly using the command below. For more details check the cited tutorial of OAI in the top of the page:
+#### 4- Check if all containers are healthy using the command below. For more details check the cited tutorial of OAI in the top of the page:
 ```
 docker ps-a
 ```
