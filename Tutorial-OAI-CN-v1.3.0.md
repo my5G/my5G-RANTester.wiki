@@ -28,14 +28,14 @@ oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml
 ```
 docker ps-a
 ```
-#### 5- Building the my5G-RANTester image:
+##### 5- Building the my5G-RANTester image:
 ```
 git clone https://github.com/my5G/oai-my5G-RANTester-docker.git
 cd oai-my5G-RANTester-docker
 docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
-#### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with OAI-CN):
+##### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with OAI-CN):
 ```
 docker-compose up -d
 ```
