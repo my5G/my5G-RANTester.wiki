@@ -39,3 +39,4 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 docker-compose up -d
 ```
+##### 7- Change the configuration tester.yaml file to select the given test
