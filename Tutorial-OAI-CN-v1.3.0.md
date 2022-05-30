@@ -15,8 +15,7 @@ $ ./scripts/syncComponents.sh --nrf-branch v1.3.0 --amf-branch v1.3.0 \
                               --ausf-branch v1.3.0 --upf-vpp-branch v1.3.0 \
                               --nssf-branch v1.3.0
 ```
-##### 2- To build the images in docker seen the [Building images](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/master/docs/BUILD_IMAGES.md):
- - In this tutorial, we use the following NFs: 
+##### 2- In this tutorial, we use the following NFs:: 
     - AMF, SMF, NRF, VPP-UPF, UDR, UDM, AUSF. All of them with tag 1.3.0.
 
 ##### 3- To execute the OAI-CN in docker, use the docker-compose and command below:
