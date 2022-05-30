@@ -3,7 +3,7 @@
 
 ### Below is a summary of the steps, described in the tutorial and some observations:
  
-##### 1- First builds the images with the tag v1.3.0, more details can be seen [here](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/my5grantester_tutorial/docs/DEPLOY_SA5G_WITH_My5g-RANTester.md):
+##### 1- First builds the images with the tag v1.3.0, more details can be seen [here](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/master/docs/BUILD_IMAGES.md):
 ```
 # Clone directly on the latest release tag
 $ git clone --branch v1.3.0 https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed.git
