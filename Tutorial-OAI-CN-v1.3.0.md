@@ -1,5 +1,5 @@
 ### This documentation is based on the tutorial developed by the OAI team at: 
-* https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/my5grantester_tutorial/docs/DEPLOY_SA5G_WITH_My5g-RANTester.md
+* https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-fed/-/blob/master/docs/DEPLOY_SA5G_WITH_My5g-RANTester.md
 
 ### Below is a summary of the steps, described in the tutorial and some observations:
  
