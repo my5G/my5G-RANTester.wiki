@@ -22,24 +22,35 @@ To install docker on your favorite OS, you can follow instruction here: https://
 
 You also need to install docker compose as detailed here: https://docs.docker.com/compose/install/
 
-## Start free5gcore v3.0.6 and my5G-RANTester(a gNB/UE simulator)
-
+##### 1- First builds the images of free5gcore v3.0.6:
 ```
 https://github.com/my5G/free5gc-docker-v3.0.6.git
 cd free5gc-docker-v3.0.6/
 make base
 docker-compose build
+```
+
+##### 2- To execute the free5GC v3.0.6 in docker, use the docker-compose and command below:
+```
 sudo docker-compose up -d
 ```
 
-You can check the environment using docker command:
+##### 4- Check if all containers are healthy using the command below:
 
 ```
-docker ps
+docker ps-a
 ```
 
-You can access the tester using docker command:
+##### 5- Building the my5G-RANTester image:
 ```
-docker exec -it "container id that running Tester" /bin/bash
+git clone https://github.com/my5G/free5gc-my5G-RANTester-docker
+cd free5gc-my5G-RANTester-docker/nf_tester
+docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
+##### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with free5GC):
+```
+docker-compose up -d
+```
+
+##### 7- Change the configuration tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
