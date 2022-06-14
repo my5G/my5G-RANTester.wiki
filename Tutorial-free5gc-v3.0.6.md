@@ -44,7 +44,7 @@ docker ps-a
 ##### 5- Building the my5G-RANTester image:
 ```
 git clone https://github.com/my5G/free5gc-my5G-RANTester-docker
-cd free5gc-my5G-RANTester-docker/nf_tester
+cd free5gc-my5G-RANTester-docker
 docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
