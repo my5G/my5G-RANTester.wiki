@@ -26,10 +26,10 @@ DOCKER_HOST_IP=This is the IP address of the your host running the docker
 
 ##### 3- To execute the open5gs v2.3.6 in docker, use the docker-compose and command below:
 ```
-set -a
-source .env
-docker-compose build --no-cache
-docker-compose up -d
+docker_open5gs$ set -a
+docker_open5gs$ source .env
+docker_open5gs$ docker-compose build --no-cache
+docker_open5gs$ docker-compose up -d
 ```
 
 ##### 4- Check if all containers are healthy using the command below:
@@ -47,7 +47,7 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 
 ##### 6- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with open5gs):
 ```
-docker-compose up -d
+open5gs-my5G-RANTester-docker$ docker-compose up -d
 ```
 
 ##### 7- Change the configuration in /open5gs-my5G-RANTester-docker/config/tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
