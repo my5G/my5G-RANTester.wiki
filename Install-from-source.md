@@ -40,7 +40,7 @@ go build app.go
 
 Edit configuration file **config/config.yml** and make the following procedures.
 
-1. Configure **amfif** with the AMF IP address, port and core name that you are testing. For example:
+1. Configure **amfif** with the AMF IP address and port that you are testing. For example:
 ```yaml
 amfif:
   ip: "127.0.0.1"
