@@ -50,4 +50,4 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 open5gs-my5G-RANTester-docker$ docker-compose up -d
 ```
 
-##### 7- Change the configuration in /open5gs-my5G-RANTester-docker/config/tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
+##### 7- Change the configuration in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
