@@ -40,12 +40,11 @@ go build app.go
 
 Edit configuration file **config/config.yml** and make the following procedures.
 
-1. Configure **amfif** with the AMF IP address, port and core name that you are testing. Currently, there are three options for **name**: my5g-core, free5gc or open5gs. For example:
+1. Configure **amfif** with the AMF IP address, port and core name that you are testing. For example:
 ```yaml
 amfif:
   ip: "127.0.0.1"
   port: 38412
-  name: "free5gc"
 ```
 
 2. Check the values in UE (key,opc,amf), as illustrated below. The same values must be registered in the 5G core under evaluation since they are used by the my5G-RANTester during the tests. For example:
