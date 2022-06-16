@@ -1,0 +1,53 @@
+### This documentation and the code is based on project developed by [Supreeth Herle](https://github.com/herlesupreeth) with some modifications. The link of the project is presented below:
+
+- https://github.com/herlesupreeth/docker_open5gs
+
+### Docker engine
+
+To install docker on your favorite OS, you can follow instruction here: https://docs.docker.com/engine/install
+
+### Docker compose
+
+You also need to install docker compose as detailed here: https://docs.docker.com/compose/install/
+
+##### 1- First builds the image of open5gs v2.3.6:
+```
+https://github.com/my5G/docker_open5gs
+cd docker_open5gs/
+make base
+docker-compose build
+```
+
+##### 2- Set your configurations in .env:
+```
+DOCKER_HOST_IP=This is the IP address of the your host running the docker
+```
+
+
+##### 3- To execute the open5gs v2.3.6 in docker, use the docker-compose and command below:
+```
+set -a
+source .env
+docker-compose build --no-cache
+docker-compose up -d
+```
+
+##### 4- Check if all containers are healthy using the command below:
+
+```
+docker ps-a
+```
+
+##### 5- Building the my5G-RANTester image:
+```
+git clone https://github.com/my5G/open5gs-my5G-RANTester-docker.git
+cd open5gs-my5G-RANTester-docker
+docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
+```
+
+##### 6- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with open5gs):
+```
+docker-compose up -d
+```
+
+##### 7- Change the configuration in /open5gs-my5G-RANTester-docker/config/tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
