@@ -27,7 +27,7 @@ oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml
 
 ##### 4- Check if all containers are healthy using the command below. For more details check the cited tutorial of OAI in the top of the page:
 ```
-docker ps-a
+docker ps -a
 ```
 ##### 5- Building the my5G-RANTester image:
 ```
