@@ -48,7 +48,7 @@ cd free5gc-my5G-RANTester-docker
 docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
-##### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with free5GC):
+##### 6- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with free5GC):
 ```
 free5gc-my5G-RANTester-docker$ docker-compose up -d
 ```
