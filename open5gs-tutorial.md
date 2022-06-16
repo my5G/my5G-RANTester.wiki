@@ -35,7 +35,7 @@ docker-compose up -d
 ##### 4- Check if all containers are healthy using the command below:
 
 ```
-docker ps-a
+docker ps -a
 ```
 
 ##### 5- Building the my5G-RANTester image:
