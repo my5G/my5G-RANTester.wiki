@@ -32,13 +32,13 @@ docker-compose build
 
 ##### 2- To execute the free5GC v3.0.6 in docker, use the docker-compose and command below:
 ```
-sudo docker-compose up -d
+free5gc-docker-v3.0.6$ docker-compose up -d
 ```
 
 ##### 4- Check if all containers are healthy using the command below:
 
 ```
-docker ps-a
+docker ps -a
 ```
 
 ##### 5- Building the my5G-RANTester image:
@@ -50,7 +50,7 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 
 ##### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with free5GC):
 ```
-docker-compose up -d
+free5gc-my5G-RANTester-docker$ docker-compose up -d
 ```
 
-##### 7- Change the configuration tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
+##### 7- Change the configuration in [tester.yaml](https://github.com/my5G/free5gc-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
