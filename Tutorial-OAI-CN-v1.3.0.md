@@ -38,6 +38,6 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 
 ##### 6- Execute the my5G-RANTester with robustness and conformance tests (to connect with OAI-CN):
 ```
-docker-compose up -d
+oai-my5G-RANTester-docker$ docker-compose up -d
 ```
 ##### 7- Change the configuration in /oai-my5G-RANTester-docker/config/tester.yaml file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
