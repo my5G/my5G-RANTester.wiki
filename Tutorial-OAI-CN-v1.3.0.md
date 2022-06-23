@@ -21,7 +21,7 @@ $ ./scripts/syncComponents.sh --nrf-branch v1.3.0 --amf-branch v1.3.0 \
 ##### 3- To execute the OAI-CN in docker, use the docker-compose and command below:
 ```
 git clone https://github.com/my5G/oai-my5G-RANTester-docker
-cp /config/docker-compose-basic-vpp-nrf.yaml oai-cn5g-fed/docker-compose/
+oai-my5G-RANTester-docker$ cp /config/docker-compose-basic-vpp-nrf.yaml oai-cn5g-fed/docker-compose/
 oai-cn5g-fed/docker-compose$ docker-compose -f docker-compose-basic-vpp-nrf.yaml up -d
 ```
 
