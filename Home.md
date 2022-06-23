@@ -4,9 +4,9 @@ Installation:
 * [with OAI-CN v1.3.0 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-OAI-CN-v1.3.0)
 * [with Open5GS v2.3.6 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-open5GS-v2.3.6)
 
-[Checking the basic installation](https://github.com/my5G/my5G-RANTester/wiki/Check-basic-install)
-
 [Configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration)
+
+[Checking the basic installation](https://github.com/my5G/my5G-RANTester/wiki/Check-basic-install)
 
 [Basic usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
