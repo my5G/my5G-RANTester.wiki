@@ -1,3 +1,5 @@
+Recommendation: check the [configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration) to setting the environments according with your environment
+
 Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test (can be necessary the execution with sudo privellege):
 
 ```
