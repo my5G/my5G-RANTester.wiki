@@ -1,9 +1,5 @@
 We have now different types of test for testing some kinds of behaviors from Core, that are show below.
 
-Keep attention about imsi because some tests was automatized(load-tests) and will not permit change. If you are using free5gcore you can use script in /dev/includes_ues.sh to added imsi and other information by webconsole. As show below:
-```
-   ./included_ues.sh <number of UEs that you want to test in load tests>  
-```
 
 - Load-test with UEs in queue*:
     - You can use the command to test with number of UEs:
