@@ -7,7 +7,7 @@ Installation:
 
 [Basic usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
-Conformance and robustness tests:
+Conformance and robustness tests (v1.0.0):
 * [Configuration](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
 * [with Free5gc v3.0.6 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-free5gc-v3.0.6)
 * [with OAI-CN v1.3.0 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-OAI-CN-v1.3.0)
