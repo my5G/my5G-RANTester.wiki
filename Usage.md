@@ -1,7 +1,7 @@
 We have now different types of test for testing some kinds of behaviors from Core, that are show below.
 
 
-- Load test using multiple UE registration in queue:
+- Load test using multiple UE registration and PDU session request in queue:
     - You can use the command to test with number of UEs:
             ```
               ./app load-test -n <number of UEs that you want to test in load tests>
@@ -19,7 +19,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
             ping google.com -I uetun3
           ```
 
-- Test UE, GNB registration:
+- Test UE registration, GNB registration and PDU session request:
     - You can use command to test:
              ``` ./app ue ```
     - Configurations in config/config.yml.
