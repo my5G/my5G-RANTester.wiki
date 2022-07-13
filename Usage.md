@@ -30,8 +30,18 @@ We have now different types of test for testing some kinds of behaviors from Cor
     ```
 
 - Test availability of AMF: 
+  -  You can use the command to test with number of UEs:
+
+            ```
+              ./app 
+            ```
 
 - Test latency of UE registration:
+  -  You can use the command to test with number of UEs:
+
+            ```
+              ./app 
+            ```
 
 
 
