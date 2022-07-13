@@ -19,7 +19,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
             ping google.com -I uetun3
           ```
 
-- Test UE, GNB registration :
+- Test UE, GNB registration:
     - You can use command to test:
              ``` ./app ue ```
     - Configurations in config/config.yml.
