@@ -8,7 +8,7 @@ Make also sure that you are in directory **my5G-RANTester/cmd**, then run the mo
 
 Recommendation: Start Wireshark to capture any traffic with ngap || sctp || nas || pfcp || icmp || gtp and visualize procedures for registration of UE.
 
-If registration of UE is successful then you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
+If registration of UE and PDU session request is successful then you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
 
 ```
 ping google.com -I uetun1
