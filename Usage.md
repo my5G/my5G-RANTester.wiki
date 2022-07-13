@@ -30,18 +30,19 @@ We have now different types of test for testing some kinds of behaviors from Cor
     ```
 
 - Test availability of AMF: 
-  -  You can use the command to test with number of UEs:
+  -  You can use the command to test:
             ```
-              ./app amf-load-loop -n 1 -t 40
+              ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
             ```
 
 - Test latency of UE registration:
-  -  You can use the command to test with number of UEs:
+  -  This command will create an queue of UE registration requests and calculate the latency for each request
+  -  Each request starts after the previous one ends
+  -  Timeout is set 10 000 ms for UE registration
+  -  You can use the command to test:
             ```
-              ./app ue-latency-interval -t 20
+              ./app ue-latency-interval -n <number of requests>
             ```
-
-
 
 ## Additional comments
 
