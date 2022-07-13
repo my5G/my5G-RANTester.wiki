@@ -30,6 +30,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
     ```
 
 - Test availability of AMF: 
+  -  This test works concurrently, and generate the a batch of requests of GNB to AMF to verify its availability 
   -  You can use the command to test:
             ```
               ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
