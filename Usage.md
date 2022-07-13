@@ -40,7 +40,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
 - Test latency of UE registration:
   -  This test will create an queue of UE registration requests (using the same configuration information) and calculate the latency for each request
   -  Each request starts after the previous one ends
-  -  Timeout is set 10 000 ms for UE registration
+  -  Timeout is set to 10 000 ms for UE registration
   -  You can use the command to test:
             ```
               ./app ue-latency-interval -n <number of requests>
