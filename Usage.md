@@ -34,7 +34,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
 ## Additional comments
 
 
-For tests, you have to include imsi UEs in web UI of test core as show below.
+For tests, you have to include IMSI UEs in web UI of test core as show below.
 
 Example: if you want to test 10 UEs you have to included imsi UE range to 2089300000001 from 2089300000010 in web UI. You can change other values in config/config.yml for example opc,k, imsi as you interest and used them in testing.
 [[https://github.com/my5G/my5G-RANTester/blob/master/docs/media/img/ues10.png|10 UEs]]
