@@ -2,6 +2,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
 
 
 - Load test using multiple UE registration and PDU session request in queue:
+    - Each request starts after the previous one ends
     - You can use the command to test with number of UEs:
             ```
               ./app load-test -n <number of UEs that you want to test in load tests>
