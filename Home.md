@@ -6,7 +6,7 @@ Installation:
 
 [Checking the basic installation](https://github.com/my5G/my5G-RANTester/wiki/Check-basic-install)
 
-[Basic usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
+[Usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
 Conformance and robustness tests (v1.0.0):
 * [configuration](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
