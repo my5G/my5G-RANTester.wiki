@@ -31,6 +31,8 @@ We have now different types of test for testing some kinds of behaviors from Cor
 
 - Test availability of AMF: 
 
+- Test latency of UE registration:
+
 
 
 ## Additional comments
