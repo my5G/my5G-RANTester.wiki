@@ -7,7 +7,7 @@ docker build -f docker/Dockerfile --target my5grantester --tag my5grantester:lat
 ```bash
 docker build --build-arg BASE_IMAGE=ubuntu:jammy -f docker/Dockerfile --target my5grantester --tag my5grantester:latest .
 ```
-### Launch Tester ###
+### Running Tester ###
 - Set your configurations in docker-compose.yaml as show below:
  
    * NGAP_REMOTE_ADDR: AMF IP address. This information is part of N2 endpoint
