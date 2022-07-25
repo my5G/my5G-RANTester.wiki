@@ -37,17 +37,21 @@ docker_open5gs$ docker-compose up -d
 ```
 docker ps -a
 ```
+##### 5- Register a UE information in http://<DOCKER_HOST_IP>:3000 and add the UE using the parameters set in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml) :
 
-##### 5- Building the my5G-RANTester image:
+```
+```
+
+##### 6- Building the my5G-RANTester image:
 ```
 git clone https://github.com/my5G/open5gs-my5G-RANTester-docker.git
 cd open5gs-my5G-RANTester-docker
 docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
-##### 6- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with open5gs):
+##### 7- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with open5gs):
 ```
 open5gs-my5G-RANTester-docker$ docker-compose up -d
 ```
 
-##### 7- Change the configuration in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
+##### 8- Change the configuration in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
