@@ -37,9 +37,11 @@ docker_open5gs$ docker-compose up -d
 ```
 docker ps -a
 ```
-##### 5- Register a UE information in http://<DOCKER_HOST_IP>:3000 and add the UE using the parameters set in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml) :
+##### 5- Register a UE information in http://<DOCKER_HOST_IP>:3000 (WEB UI) using the parameters set in [tester.yaml](https://github.com/my5G/open5gs-my5G-RANTester-docker/blob/main/config/tester.yaml). Credentials for acessing WEB UI is shown below:
 
 ```
+Username : admin
+Password : 1423
 ```
 
 ##### 6- Building the my5G-RANTester image:
