@@ -41,6 +41,13 @@ free5gc-docker-v3.0.6$ docker-compose up -d
 docker ps -a
 ```
 
+##### 5- Register a UE information in http://<host_IP>:5000 (WEB UI) using the parameters set in [tester.yaml](https://github.com/my5G/free5gc-my5G-RANTester-docker/blob/main/config/tester.yaml). Credentials for acessing WEB UI is shown below:
+
+```
+Username: admin
+Password: free5gc
+```
+
 ##### 5- Building the my5G-RANTester image:
 ```
 git clone https://github.com/my5G/free5gc-my5G-RANTester-docker
