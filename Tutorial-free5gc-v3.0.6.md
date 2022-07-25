@@ -48,16 +48,16 @@ Username: admin
 Password: free5gc
 ```
 
-##### 5- Building the my5G-RANTester image:
+##### 6- Building the my5G-RANTester image:
 ```
 git clone https://github.com/my5G/free5gc-my5G-RANTester-docker
 cd free5gc-my5G-RANTester-docker
 docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 ```
 
-##### 6- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with free5GC):
+##### 7- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with free5GC):
 ```
 free5gc-my5G-RANTester-docker$ docker-compose up -d
 ```
 
-##### 7- Change the configuration in [tester.yaml](https://github.com/my5G/free5gc-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
+##### 8- Change the configuration in [tester.yaml](https://github.com/my5G/free5gc-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
