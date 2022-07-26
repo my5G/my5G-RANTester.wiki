@@ -19,7 +19,7 @@ echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
 source ~/.bashrc
 ```
 
-## RAN Tester
+## Tester installation
 
 1- Download the source code:
 ```
