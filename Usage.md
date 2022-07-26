@@ -27,7 +27,6 @@ We have now different types of test for testing some kinds of behaviors from Cor
     - If registration of UE is successful so you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
     ```
       ping google.com -I uetun1
-           
     ```
 
 - Test availability of AMF: 
