@@ -2,7 +2,7 @@ Recommendation: check the [configuration](https://github.com/my5G/my5G-RANTester
 
 Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test (can be necessary the execution with sudo privellege):
 
-```
+```bash
 $ ./app ue
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="my5G-RANTester version 0.1"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg=---------------------------------------
@@ -82,7 +82,7 @@ Recommendation: Start Wireshark to capture any traffic with ngap || sctp || nas 
 
 If registration of UE and PDU session request is successful then you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
 
-```
+```bash
 ping google.com -I uetun1
 ```
 
