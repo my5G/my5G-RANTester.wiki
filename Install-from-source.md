@@ -38,7 +38,7 @@ cd cmd
 go build app.go
 ```
 
-4- Edit [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file **config/config.yml** and make the following procedures. For more details see the page [configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration).
+4- Edit [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file and make the following procedures. For more details see the page [configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration).
 
 1. Configure **amfif** with the AMF IP address and its port that you are testing. For example:
 ```yaml
