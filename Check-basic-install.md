@@ -6,10 +6,10 @@ Make also sure that you are in directory **my5G-RANTester/cmd**, then run the mo
 $ ./app ue
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="my5G-RANTester version 0.1"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg=---------------------------------------
-my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER] Starting test function: Testing registration of multiple UEs"
+my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER] Starting test function: Testing an ue attached with configuration"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][UE] Number of UEs: 1"
-my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][GNB] gNodeB control interface IP/Port: 192.168.70.143/9487"
-my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][GNB] gNodeB data interface IP/Port: 192.168.72.143/2152"
+my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][GNB] Control interface IP/Port: 192.168.70.143/9487"
+my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][GNB] Data interface IP/Port: 192.168.72.143/2152"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[TESTER][AMF] AMF IP/Port: 192.168.70.132/38412"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg=---------------------------------------
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="[GNB] SCTP/NGAP service is running"
