@@ -8,7 +8,7 @@ To see all command options try:
 $ ./app --help
 ```
 
-```
+```console
 INFO[0000] my5G-RANTester version 1.0                   
 NAME:
    app - A new cli application
