@@ -3,6 +3,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
 
 - Load test using multiple UE registration and PDU session request in queue:
     - Each request starts after the previous one ends
+    -  Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml)
     - You can use the command to test with number of UEs:
             ```
               $ ./app load-test -n <number of UEs that you want to test in load tests>
@@ -23,10 +24,10 @@ We have now different types of test for testing some kinds of behaviors from Cor
 - Test UE registration, GNB registration and PDU session request:
     - You can use command to test:
              ```$ ./app ue ```
-    - Configurations in config/config.yml.
+    - Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml).
     - If registration of UE is successful so you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
     ```
-      ping google.com -I uetun1
+      $ ping google.com -I uetun1
     ```
 
 - Test availability of AMF: 
@@ -40,6 +41,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  This test will create an queue of UE registration requests (using the same configuration information) and calculate the latency for each request
   -  Each request starts after the previous one ends
   -  Timeout is set to 10 000 ms for UE registration
+  -  Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml)
   -  You can use the command to test:
             ```
               $ ./app ue-latency-interval -n <number of requests>
