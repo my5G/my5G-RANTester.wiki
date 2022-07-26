@@ -34,3 +34,9 @@ docker build --build-arg BASE_IMAGE=ubuntu:jammy -f docker/Dockerfile --target m
 ```bash
 docker-compose -f docker/docker-compose.yaml up -d
 ```
+
+- Check the logs of my5grantester:
+
+```
+docker logs my5G-RANTester
+```
