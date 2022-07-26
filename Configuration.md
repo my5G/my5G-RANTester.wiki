@@ -25,11 +25,9 @@ GLOBAL OPTIONS:
    --help, -h  show help (default: false)
 ```
 
-## Environment Variables
-
 ## Configuration File
 
- The options that can be set is in [configuration file](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) and explained below:
+ The options that can be set is in [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file and explained below:
 
 NG-RAN or gNB Configuration:
 
