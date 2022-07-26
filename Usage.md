@@ -5,24 +5,24 @@ We have now different types of test for testing some kinds of behaviors from Cor
     - Each request starts after the previous one ends
     - You can use the command to test with number of UEs:
             ```
-              ./app load-test -n <number of UEs that you want to test in load tests>
+              $ ./app load-test -n <number of UEs that you want to test in load tests>
             ```
 
     - For example for testing with 3 UEs:
             ```
-              ./app load-test -n 3
+              $ ./app load-test -n 3
             ```
 
      - If registration of UEs are successful so you can test connectivity of UEs with internet as show below:
           ```
-            ping google.com -I uetun1
-            ping google.com -I uetun2
-            ping google.com -I uetun3
+            $ ping google.com -I uetun1
+            $ ping google.com -I uetun2
+            $ ping google.com -I uetun3
           ```
 
 - Test UE registration, GNB registration and PDU session request:
     - You can use command to test:
-             ``` ./app ue ```
+             ```$ ./app ue ```
     - Configurations in config/config.yml.
     - If registration of UE is successful so you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
     ```
@@ -33,7 +33,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  This test works concurrently, and generate a batch of requests of GNB to AMF to verify its availability 
   -  You can use the command to test:
             ```
-              ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
+              $ ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
             ```
 
 - Test latency of UE registration:
@@ -42,7 +42,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  Timeout is set to 10 000 ms for UE registration
   -  You can use the command to test:
             ```
-              ./app ue-latency-interval -n <number of requests>
+              $ ./app ue-latency-interval -n <number of requests>
             ```
 
 ## Additional comments
