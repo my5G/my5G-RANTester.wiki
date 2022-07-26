@@ -10,32 +10,32 @@ The installation can be done directly in the host OS or inside a virtual machine
 
 Install Go (assuming there is no previous version installed):
 ```bash
-wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
-sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
-mkdir -p ~/go/{bin,pkg,src}
-echo 'export GOPATH=$HOME/go' >> ~/.bashrc
-echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
-echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
-source ~/.bashrc
+$ wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
+$ sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
+$ mkdir -p ~/go/{bin,pkg,src}
+$ echo 'export GOPATH=$HOME/go' >> ~/.bashrc
+$ echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
+$ echo 'export PATH=$PATH:$GOPATH/bin:$GOROOT/bin' >> ~/.bashrc
+$ source ~/.bashrc
 ```
 
 ## Tester installation
 
 1- Download the source code:
 ```bash
-git clone https://github.com/my5G/my5G-RANTester.git
+$ git clone https://github.com/my5G/my5G-RANTester.git
 ```
 
 2- Install the dependencies:
 ```bash
-cd my5G-RANTester
-go mod download
+$ cd my5G-RANTester
+$ go mod download
 ```
   
 3- Build the binary:
 ```bash
-cd cmd 
-go build app.go
+$ cd cmd 
+$ go build app.go
 ```
 
 4- Edit [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file and make the following procedures. For more details see the page [configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration).
