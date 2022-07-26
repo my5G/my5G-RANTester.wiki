@@ -21,26 +21,26 @@ source ~/.bashrc
 
 ## RAN Tester
 
-Download the source code:
+1- Download the source code:
 ```
 git clone https://github.com/my5G/my5G-RANTester.git
 ```
 
-Install the dependencies:
+2- Install the dependencies:
 ```
 cd my5G-RANTester
 go mod download
 ```
   
-Build the binary:
+3- Build the binary:
 ```
 cd cmd 
 go build app.go
 ```
 
-Edit [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file **config/config.yml** and make the following procedures.
+4- Edit [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file **config/config.yml** and make the following procedures. For more details see the page [configuration](https://github.com/my5G/my5G-RANTester/wiki/Configuration).
 
-1. Configure **amfif** with the AMF IP address and port that you are testing. For example:
+1. Configure **amfif** with the AMF IP address and its port that you are testing. For example:
 ```yaml
 amfif:
   ip: "127.0.0.1"
