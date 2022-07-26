@@ -2,7 +2,7 @@ Recommendation: check the [configuration](https://github.com/my5G/my5G-RANTester
 
 Make also sure that you are in directory **my5G-RANTester/cmd**, then run the most basic test (can be necessary the execution with sudo privellege):
 
-```bash
+```console
 $ ./app ue
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="my5G-RANTester version 0.1"
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg=---------------------------------------
