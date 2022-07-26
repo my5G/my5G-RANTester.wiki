@@ -4,7 +4,7 @@
 
 To see all command options try: 
 
-```
+```bash
 $ ./app --help
 ```
 
