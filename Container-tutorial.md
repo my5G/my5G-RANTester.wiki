@@ -37,11 +37,8 @@ $ docker-compose -f docker/docker-compose.yaml up -d
 
 - Check the logs of tester:
 
-```bash
-$ docker logs my5grantester
-```
-
 ```console
+$ docker logs my5grantester
 Creating my5grantester ... done
 Attaching to my5grantester
 my5grantester    | time="2022-05-11T21:59:28Z" level=info msg="my5G-RANTester version 0.1"
