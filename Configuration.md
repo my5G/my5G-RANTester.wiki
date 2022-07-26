@@ -4,11 +4,8 @@
 
 To see all command options try: 
 
-```bash
-$ ./app --help
-```
-
 ```console
+$ ./app --help
 INFO[0000] my5G-RANTester version 1.0                   
 NAME:
    app - A new cli application
