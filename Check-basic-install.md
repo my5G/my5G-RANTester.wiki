@@ -83,7 +83,7 @@ Recommendation: Start Wireshark to capture any traffic with ngap || sctp || nas 
 If registration of UE and PDU session request is successful then you can visualize an interface in your host with name "uetun1". Then check connectivity of UE with internet as show below:
 
 ```bash
-ping google.com -I uetun1
+$ ping google.com -I uetun1
 ```
 
 ## More information
