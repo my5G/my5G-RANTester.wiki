@@ -30,7 +30,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
       $ ping google.com -I uetun1
     ```
 
-- Test availability of AMF: 
+- Test AMF responses per second: 
   -  This test works concurrently, and generate a batch of requests of GNB to AMF to verify its availability 
   -  You can use the command to test:
             ```
