@@ -30,7 +30,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
       $ ping google.com -I uetun1
     ```
 - Test AMF availability:
-  -  This test checks AMF availability.
+  -  This test checks AMF availability
   -  This test generates a request per second to AMF to verify its availability 
   -  The timeout to wait the AMF response is 1 second 
   -  In logs, 0 means unavailability and 1 means availability in the respective second
