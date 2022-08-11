@@ -29,6 +29,14 @@ We have now different types of test for testing some kinds of behaviors from Cor
     ```
       $ ping google.com -I uetun1
     ```
+- Test AMF availability:
+  -  This test checks AMF availability.
+  -  This test generates a request per second to AMF to verify its availability 
+  -  In logs, 0 means unavailability and 1 means availability
+  -  You can use the command to test:
+            ```
+              $ ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
+            ```
 
 - Test AMF responses per second: 
   -  This test works concurrently, and generate a batch of requests of GNB to AMF to verify its availability 
