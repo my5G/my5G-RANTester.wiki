@@ -33,7 +33,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  This test checks AMF availability.
   -  This test generates a request per second to AMF to verify its availability 
   -  The timeout to wait the AMF response is 1 second 
-  -  In logs, 0 means unavailability and 1 means availability in the respectivley 
+  -  In logs, 0 means unavailability and 1 means availability in the respective second
   -  We recommend putting a value of 3 in the logs in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) to only see test information
   -  You can use the command to test:
             ```
