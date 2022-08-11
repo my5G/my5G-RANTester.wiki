@@ -34,13 +34,15 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  This test generates a request per second to AMF to verify its availability 
   -  The timeout to wait the response of amf is 1 second 
   -  In logs, 0 means unavailability and 1 means availability
+  -  We recommend putting a value of 3 in the logs in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) to only see test information
   -  You can use the command to test:
             ```
               $ ./app amf-availability -t <duration of the test in seconds>
             ```
 
 - Test AMF responses per second: 
-  -  This test works concurrently, and generate a batch of requests of GNB to AMF to verify its availability 
+  -  This test works concurrently, and generate a batch of requests of GNB to AMF to verify its availability
+  -  We recommend putting a value of 3 in the logs in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) to only see test information
   -  You can use the command to test:
             ```
               $ ./app amf-load-loop -n <number of requests per second> -t <duration of the test in seconds>
@@ -51,6 +53,7 @@ We have now different types of test for testing some kinds of behaviors from Cor
   -  Each request starts after the previous one ends
   -  Timeout is set to 10 000 ms for UE registration
   -  Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml)
+  -  We recommend putting a value of 3 in the logs in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) to only see test information
   -  You can use the command to test:
             ```
               $ ./app ue-latency-interval -n <number of requests>
