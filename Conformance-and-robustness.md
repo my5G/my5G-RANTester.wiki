@@ -28,7 +28,7 @@ UE Configuration:
 * **hplmn**: the MCC and MNC part of IMSI information for the UE.
 * **snssai**: refers information about PDU Session. In this case, specifies the slice for the PDU Session.
 * **integrity**: select one integrity and one ciphering algorithm using true.
-* **test**: options for trigger different behaviors for 5GC in UE Registration flow, let it option in blank to testing:
+* **test**: options for trigger different behaviors for 5GC in UE Registration flow, set the field with test name to testing:
     - test-imei: send Security Mode Complete message without IMEISV and then sends IMEI in clear-text (if requested by 5GC).
     - test-non-clear-text: send non-clear text IEs as clear text IEs in Registration Request message (for example, 5GMM capability).
     - test-5g-guti: send Registration Request message with 5G-guti not know by AMF for triggering identification procedure.
