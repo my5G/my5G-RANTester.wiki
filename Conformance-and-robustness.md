@@ -35,7 +35,7 @@ UE Configuration:
     - test-without-identity: send Registration Request message without 5GS mobile identity
     - test-resend-registration-request: send Security Mode Complete without a retransmission of Registration Request
     - test-invalid-flows: not sent Security Mode Complete and send UL NAS Transport/PDU Session Establishment Request without any NAS context security
-    - test-authentication-reject: bypass MAC verification in Authentication Request and sends Authentication Response with invalid response for challenge of authentication
+    - test-authentication-reject: bypass MAC verification in Authentication Request and sends Authentication Response with invalid response for the challenge of authentication
 
 AMF Configuration:
  * **Ip**: AMF IP address. This information is part of N2 endpoint.
