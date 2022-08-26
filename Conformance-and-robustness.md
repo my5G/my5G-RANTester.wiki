@@ -34,7 +34,7 @@ UE Configuration:
     - test-5g-guti: send Registration Request message with 5G-guti not know by AMF for triggering identification procedure.
     - test-without-identity: send Registration Request message without 5GS mobile identity
     - test-resend-registration-request: send Security Mode Complete without a retransmission of Registration Request
-    - test-invalid-flows: not sent Security Mode Complete and send UL NAS Transport/PDU Session Establishment Request without any NAS context security
+    - test-invalid-flows: does not send Security Mode Complete and send UL NAS Transport/PDU Session Establishment Request without any NAS context security
     - test-authentication-reject: bypass MAC verification in Authentication Request and sends Authentication Response with invalid response for the challenge of authentication
 
 AMF Configuration:
