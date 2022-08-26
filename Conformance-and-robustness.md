@@ -12,7 +12,7 @@ NG-RAN or gNB Configuration:
 * **dataif**: IP and Port for N3 interface for NG-RAN. NG-RAN will use IP and Port to communicates with UPF and receive GTP packets from UPF via UDP socket. It's usually your machine's ip. Change depending on your environment.
 * **plmnlist**: contains MCC (Mobile Country Code value)/ MNC (Mobile Network Code), TAC (Tracking Area Code) and gnbid information. These information must be consistent with AMF configuration and UE's SUCI.
 * **slicesupportlist**: The list of slices supported by this gNB by tracking area. It's usually the slice that you will want to connect in the 5G Core.
-* **test**: two options for trigger different behaviors for 5GC in UE Registration flow:
+* **test**: two options for trigger different behaviors for 5GC in UE Registration flow, set the field with test name to testing:
  
     - test-normal-registration: put the UEContextRequest field in Initial UE Message. This setting generates a certain message flow in the UE registration
     - test-context-registration: do not put the UEContextRequest field in Initial UE Message. This setting generates a different message flow in the UE registration
