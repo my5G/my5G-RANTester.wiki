@@ -29,6 +29,12 @@ We have now different types of test for testing some kinds of behaviors from Cor
     ```
       $ ping google.com -I uetun1
     ```
+
+- Test GNB registration:
+    - You can use command to test:
+             ```$ ./app gnb```
+    - Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml).
+   
 - Test AMF availability:
   -  This test checks AMF availability
   -  This test generates a request per second to AMF to verify its availability 
