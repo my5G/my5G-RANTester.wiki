@@ -24,9 +24,9 @@ UE Configuration:
 * **opc**: Operator Code Value. The key must be the same set in web ui of 5GC for UE. This field is used for authentication of UE. 
 * **amf**: Authentication Management Field (AMF). This field is used for authentication of UE.
 * **sqn**: Sequence Number. The default value must work in the basics case, e.g, registration of UE. If you want to trigger resynchronization of sqn in authentication process with 5GC, try to change this value.
-* **dnn**: refers information about PDU Session. In this case, specifies the data network for the PDU Session. 
+* **dnn**: refers information about PDU Session. In this case, specifies the data network for the PDU Session and can be used for SMF/UPF selection. 
 * **hplmn**: the MCC and MNC part of IMSI information for the UE.
-* **snssai**: refers information about PDU Session. In this case, specifies the slice for the PDU Session.
+* **snssai**: refers information about PDU Session. In this case, specifies the slice for the PDU Session and can be used for SMF/UPF selection.
 * **integrity**: select one integrity and one ciphering algorithm using true.
 * **test**: options for trigger different behaviors for 5GC in UE Registration flow, set the field with test name to testing:
     - test-imei: send Security Mode Complete message without IMEISV and then sends IMEI in clear-text (if requested by 5GC).
