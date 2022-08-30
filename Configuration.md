@@ -41,7 +41,7 @@ UE Configuration:
 * **key**: Permanent Subscription Key. The key must be the same set in web ui of 5GC for UE. This field is used for authentication of UE. Currently the my5GTester only supports 5G-AKA authentication method.
 * **opc**: Operator Code Value. The key must be the same set in web ui of 5GC for UE. This field is used for authentication of UE. 
 * **amf**: Authentication Management Field (AMF). This field is used for authentication of UE.
-* **sqn**: Sequence Number. The default value will work in the basics case, e.g, registration of UE. If you want to trigger resynchronization of sqn in authentication process with 5GC, try to change this value.
+* **sqn**: Sequence Number. The default value will work in the basics case, e.g, registration of UE. If you want to trigger resynchronization of Sequence Number (SQN) in authentication process with 5GC, try to change this value.
 * **dnn**: refers information about PDU Session. In this case, specifies the data network for the PDU Session and can be used for SMF/UPF selection.
 * **hplmn**: the MCC and MNC part of IMSI information for the UE.
 * **snssai**: refers information about PDU Session. In this case, specifies the slice for the PDU Session and can be used for SMF/UPF selection.
