@@ -67,6 +67,8 @@ We have now different types of test for testing some kinds of behaviors from Cor
 
 ## Additional comments
 
+To generate simultaneous registration requests you can try to create multiple instances of the tester using containers, for example.
+
 
 For tests, you have to include IMSI UEs in web UI of test core as show below.
 
