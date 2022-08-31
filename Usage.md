@@ -69,7 +69,6 @@ We have now different types of test for testing some kinds of behaviors from Cor
 
 To generate simultaneous registration requests you can try to create multiple instances of the tester using containers, for example.
 
-
 For tests, you have to include IMSI UEs in web UI of test core as show below.
 
 Example: if you want to test 10 UEs you have to included IMSI UE range to 2089300000001 from 2089300000010 in web UI. You can change other values in config/config.yml for example opc,k, msin, hplmn as you interest and used them in testing.
