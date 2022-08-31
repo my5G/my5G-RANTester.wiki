@@ -36,6 +36,7 @@ UE Configuration:
     - test-resend-registration-request: send Security Mode Complete without a retransmission of Registration Request
     - test-invalid-flows: does not send Security Mode Complete instead, send UL NAS Transport/PDU Session Establishment Request without any NAS context security
     - test-authentication-reject: bypass MAC verification in Authentication Request and sends Authentication Response with invalid response for the challenge of authentication
+    - blank: test normal behavior of NAS messages in UE registration
 
 AMF Configuration:
  * **Ip**: AMF IP address. This information is part of N2 endpoint.
