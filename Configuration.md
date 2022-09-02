@@ -42,7 +42,7 @@ COMMANDS:
    ue, ue                Testing an ue attached with configuration
    gnb, gnb              Testing an gnb attached with configuration
    load-test, load-test  Load endurance stress tests.
-   Example for testing multiple UEs: load-test -n 5 
+   Example for testing multiple UEs in queue (sequential): load-test -n 5 
 
    help, h  Shows a list of commands or help for one command
 
