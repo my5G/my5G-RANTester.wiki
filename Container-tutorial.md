@@ -26,7 +26,7 @@ $ docker build --build-arg BASE_IMAGE=ubuntu:jammy -f docker/Dockerfile --target
    * AMF: Authentication Management Field (AMF). This field is used for authentication of UE.
    * SQN: Sequence Number. The default value will work in the basics case, e.g, registration of UE. If you want to trigger resynchronization of sqn in authentication process with 5GC, try to change this value.
    * DNN: refers information about PDU Session. In this case, specifies the data network for the PDU Session.
-   * NUM_UE: number of simulate UEs 
+   * NUM_UE: number of simulate UEs (see the [Usage page](https://github.com/my5G/my5G-RANTester/wiki/Usage) for a better understating of the load-test)
   
 - Make sure you have set up core-network already since we will reuse docker network
 
