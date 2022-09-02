@@ -1,30 +1,5 @@
 # Configurations:
 
-## Command Line Options
-
-To see all command options try: 
-
-```console
-$ ./app --help
-INFO[0000] my5G-RANTester version 1.0                   
-NAME:
-   app - A new cli application
-
-USAGE:
-   app [global options] command [command options] [arguments...]
-
-COMMANDS:
-   ue, ue                Testing an ue attached with configuration
-   gnb, gnb              Testing an gnb attached with configuration
-   load-test, load-test  Load endurance stress tests.
-   Example for testing multiple UEs: load-test -n 5 
-
-   help, h  Shows a list of commands or help for one command
-
-GLOBAL OPTIONS:
-   --help, -h  show help (default: false)
-```
-
 ## Configuration File
 
  The options that can be set is in [configuration](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) file and explained below:
@@ -49,3 +24,29 @@ UE Configuration:
 AMF Configuration:
  * **Ip**: AMF IP address. This information is part of N2 endpoint.
  * **Port**:  AMF Port address. This information is part of N2 endpoint
+
+## Command Line Options
+
+To see all command options try: 
+
+```console
+$ ./app --help
+INFO[0000] my5G-RANTester version 1.0                   
+NAME:
+   app - A new cli application
+
+USAGE:
+   app [global options] command [command options] [arguments...]
+
+COMMANDS:
+   ue, ue                Testing an ue attached with configuration
+   gnb, gnb              Testing an gnb attached with configuration
+   load-test, load-test  Load endurance stress tests.
+   Example for testing multiple UEs: load-test -n 5 
+
+   help, h  Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --help, -h  show help (default: false)
+```
+To see more information about tests see the [Usage](https://github.com/my5G/my5G-RANTester/wiki/Usage) page.
