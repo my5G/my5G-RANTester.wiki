@@ -1,7 +1,7 @@
 We have now different types of test for testing some kinds of behaviors from Core, that are show below.
 
 
-- Load test using multiple UE registration and PDU session request in queue ((are not sent simultaneously):
+- Load test using multiple UE registration and PDU session request in queue (are not sent simultaneously):
     - Each UE Registration and PDU Session request starts after the ending of timer of 10 seconds
     - This test simulates a GNB with multiple UEs
     - Configurations in [config/config.yml](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml). MSIN number will be incremented by one for each of the UEs (starting from the MSIN specified in the [configuration file](https://github.com/my5G/my5G-RANTester/blob/master/config/config.yml) in the MSIN field)
