@@ -13,8 +13,8 @@ You also need to install docker compose as detailed here: https://docs.docker.co
 ##### 1- First builds the image of open5gs v2.3.6:
 ```
 git clone https://github.com/my5G/docker_open5gs
-cd docker_open5gs/
-make base
+cd docker_open5gs/base
+docker build --no-cache --force-rm -t docker_open5gs .
 docker-compose build
 ```
 
