@@ -15,7 +15,6 @@ You also need to install docker compose as detailed here: https://docs.docker.co
 git clone https://github.com/my5G/docker_open5gs
 cd docker_open5gs/base
 docker build --no-cache --force-rm -t docker_open5gs .
-docker-compose build
 ```
 
 ##### 2- Set your configurations in .env:
