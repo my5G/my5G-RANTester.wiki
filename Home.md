@@ -15,5 +15,3 @@ Conformance and robustness tests (v1.0.0):
 * [with Open5GS v2.3.6 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-open5GS-v2.3.6)
 
 [Troubleshooting](https://github.com/my5G/my5G-RANTester/wiki/Troubleshooting)
-
-[3GPP coverage](https://github.com/my5G/my5G-RANTester/wiki/3GPP-coverage)
