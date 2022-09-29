@@ -2,7 +2,7 @@
 
 ### OBS: First to use the tests presents in article use the release version v1.0.0
 
-### OBS: To use conformance and robustness you can use the command line ./app ue to trigger the UE registration
+### OBS: For conformance and robustness tests you can use the command line ./app ue to trigger the UE registration.  Wireshark can be used to capture any traffic with ngap || sctp || nas || icmp || gtp to visualize procedures for registration of UE.
 
 ### The configuration file used is different from the one in the master, as it contains a greater number of options. Specified below:
 
