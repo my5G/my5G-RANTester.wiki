@@ -59,7 +59,7 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 
 ##### 8- Start Wireshark to capture any traffic with ngap || sctp || nas || pfcp || icmp || gtp and visualize procedures for registration of UE
 
-##### 9- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with free5GC):
+##### 9- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 6 (to connect with free5GC):
 ```
 free5gc-my5G-RANTester-docker$ docker-compose up -d
 ```
