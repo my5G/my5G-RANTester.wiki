@@ -43,7 +43,7 @@ docker build -f nf_tester/Dockerfile --tag my5grantester:latest .
 
 ##### 6- Change the configuration in [tester.yaml](https://github.com/my5G/oai-my5G-RANTester-docker/blob/main/config/tester.yaml) file to select the given test. For more information about the tests available [here](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
 
-##### 7- Start Wireshark to capture any traffic with ngap || sctp || nas || icmp || gtp and visualize procedures for registration of UE
+##### 7- Start Wireshark to capture any traffic with ngap || sctp || nas and visualize procedures for registration of UE
 
 ##### 8- Execute the my5G-RANTester with robustness and conformance tests in the same directory of the item 5 (to connect with OAI-CN):
 ```
