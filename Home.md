@@ -8,7 +8,7 @@ Installation:
 
 [Usage](https://github.com/my5G/my5G-RANTester/wiki/Usage)
 
-Proof-of-concept (PoC) conformance and robustness tests (validations_v1.0.0 branch):
+Proof-of-concept (PoC) conformance and robustness tests (with validations_v1.0.0 branch):
 * [configuration](https://github.com/my5G/my5G-RANTester/wiki/Conformance-and-robustness)
 * [with Free5gc v3.0.6 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-free5gc-v3.0.6)
 * [with OAI-CN v1.3.0 in docker environment](https://github.com/my5G/my5G-RANTester/wiki/Tutorial-OAI-CN-v1.3.0)
